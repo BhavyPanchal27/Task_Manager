@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- LEFT PANEL -->
+  <div class="panel">
+    <h2>TASK MANAGER</h2>
+
+    <input type="text" id="title" placeholder="Task title">
+    <textarea id="desc" placeholder="Task description"></textarea>
+    <input type="date" id="date">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <select id="filter" onchange="render()">
+      <option value="all">All</option>
+      <option value="pending">Pending</option>
+      <option value="completed">Completed</option>
+      <option value="overdue">Overdue</option>
+    </select>
+
+    <p id="error"></p>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="timeline" id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
